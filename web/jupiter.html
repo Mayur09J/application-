@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        * {
+            margin: 0%;
+            padding: 0%;
+            box-sizing: border-box;
+
+        }
+
+        html,
+        body {
+            width: 100%;
+            height: 100%;
+        }
+
+        .header {
+            width: 100%;
+            height: 10vh;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            padding: 2% 6%;
+        }
+
+        .mid ul {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            list-style: none;
+        }
+
+        li {
+            margin-right: 10px;
+            position: relative;
+
+        }
+
+        li::before {
+            position: absolute;
+            content: '';
+            background-color: #000;
+            /* width: 100%;*/
+            height: 2px;
+            bottom: -5px;
+            transition: 1s;
+
+        }
+
+        li:hover::before {
+            width: 100%;
+        }
+
+        .thir button {
+            background-color: #000;
+            color: white;
+            width: 120px;
+            height: 30px;
+            border-radius: 20px;
+        }
+
+        .section2 {
+            width: 100%;
+            height: 90vh;
+            background-color: grey;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .left {
+            width: 50%;
+            height: 100%;
+            display: flex;
+            align-items: left;
+            /*justify-content: center;*/
+            flex-direction: column;
+            padding: 2% 6%;
+        }
+
+        .left h2 {
+            margin-top: 120px;
+            font-size: 3rem;
+        }
+
+        .left p {
+            color: #433e3e;
+            margin: 1rem 0 0 0;
+            width: 85%;
+        }
+
+        .left button {
+            width: 150px;
+            height: 40px;
+            background-color: transparent;
+            border: none;
+            margin-top: 1.5rem;
+            border: 1px solid #000;
+            border-radius: 20px;
+            font-size: 16px;
+            position: relative;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: #ffffff;
+            z-index: 1;
+
+        }
+
+        .left button::before {
+            position: absolute;
+            content: '';
+            background-color: #000;
+            width: 0%;
+            height: 100%;
+            border-radius: 20px;
+            z-index: -1;
+            transition: .5s;
+
+
+        }
+
+        .left button:hover::before {
+            width: 100%;
+
+            color: white;
+        }
+
+        .right {
+            width: 50%;
+            height: 100%;
+            /*            background-color: red;*/
+            background-image: url('Jupiter.png');
+            background-position: center;
+            background-repeat: no-repeat;
+            background-size: contain;
+        }
+
+        a {
+            text-decoration: none;
+            color: #000;
+        }
+    </style>
+</head>
+
+<body>
+
+</body>
+<div class="header">
+    <div class="logo">
+        <h2>Galaxy</h2>
+    </div>
+    <div class="mid">
+        <ul>
+            <a href="index.html">
+                <li>Home</li>
+            </a>
+            <a href="uranus.html">
+                <li>Uranus</li>
+            </a>
+            <a href="jupiter.html">
+
+                <li>Jupiter</li>
+            </a>
+            <a href="sun.html">
+                <li>Mercury</li>
+            </a>
+        </ul>
+    </div>
+    <div class="thir"><Button>More</Button></div>
+</div>
+<div class="section2">
+    <div class="left">
+        <h2>Jupiter</h2>
+        <p> Jupiter is the largest planet in the solar system.
+            It is the fifth planet from the Sun.
+            Jupiter is a gas giant made mostly of hydrogen.
+            It has a strong magnetic field.
+            The Great Red Spot is a giant storm on Jupiter.
+            Jupiter has many moons.
+            Ganymede is the largest moon in the solar system.
+            Jupiter has faint rings.
+            It rotates very fast on its axis.
+            Jupiter protects inner planets from asteroids.
+        </p>
+        <a href="index.html"><button>Explore</button></a>
+    </div>
+    <div class="right"></div>
+</div>
+
+</html>
